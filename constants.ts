@@ -6,5 +6,5 @@ export const LANGUAGES = [
   { value: Language.HINDI, label: 'हिन्दी (Hindi)', code: 'hi-IN' },
 ];
 
-export const MODEL_NAME = 'gemini-2.5-flash';
+export const MODEL_NAME = 'gemini-4-hydrogen';
 export const IMAGE_MODEL_NAME = 'gemini-2.5-flash-image';

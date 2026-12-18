@@ -1,4 +1,4 @@
-import { VeterinaryContact } from '../types';
+import type { VeterinaryContact } from '../types.ts';
 
 export const ALL_VETERINARY_CONTACTS: Omit<VeterinaryContact, 'mapsLink'>[] = [
   // Tamil Nadu (Chennai & Near IIT Madras)

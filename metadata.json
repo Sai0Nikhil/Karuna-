@@ -4,5 +4,8 @@
     "microphone"
   ],
   "name": "Copy of Karuṇā 1-2",
-  "description": "AI-powered animal rescue assistant"
+  "description": "AI-powered animal rescue assistant",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
